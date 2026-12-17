@@ -5,10 +5,10 @@
 
 - **University:** Brainware University
 - **Course:** BCA (MAWT)
-- **Student Name:** Barsan Maity
-- **Student Code:** BWU/BCM/24/010
+- **Student Name:** Avijit Sahoo
+- **Student Code:** BWU/BCM/24/012
 - **Subject:** Machine Learning
-- **Project Type:** Project-Based Learning (PBL)
+- **Project Type:**  (PBL)Project-Based Learning 
 - **Project Topic:** Churn Risk Prediction
 
 ---
@@ -222,8 +222,8 @@ This approach can help businesses identify customers who may be at risk of leavi
 
 ---
 
-**Developed by:** Barsan Maity  
-**Student Code:** BWU/BCM/24/010  
+**Developed by:** Avijit Sahoo  
+**Student Code:** BWU/BCM/24/012  
 **Course:** BCA (MAWT)  
 **University:** Brainware University  
 **Project:** Machine Learning PBL
